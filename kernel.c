@@ -16,9 +16,9 @@
  * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
  * he is negated. ( placed in a context of choice, it means a negative choice against him. )
  *
- * 'don't' is a predicate that has degenerated into a break syllable, expressing negation, and is overlaid onto a subject. that is,
- * the meaning expressed by the subject-predicate unit is false, and the opposite meaning is true. for example, if 'red' is false,
- * then the opposite meaning 'not red' is true.
+ * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negative form of 'do'.
+ * it means that 'do' is false, and the opposite meaning is true. for example, if 'red' is false, then the opposite meaning
+ * 'not red' is true. in other words, negation is just taking the opposite meaning.
  *
  * note: a predicate can express a complete meaning on its own without the help of other words.
  * note: in English, there are only two predicates, 'be' and 'do', which have already degenerated into break syllables, so we
