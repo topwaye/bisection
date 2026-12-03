@@ -16,9 +16,29 @@
  * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
  * he is negated. ( placed in a context of choice, it means a negative choice against him. )
  *
- * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negative form of 'do'.
- * it means that 'do' is false, and the opposite meaning is true. for example, if 'red' is false, then the opposite meaning
- * 'not red' is true. in other words, negation is just taking the opposite meaning.
+ * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negative form of 'do',
+ * which means that 'do' is false, and the opposite meaning is true. for example, if 'red' is false, then the opposite meaning
+ * 'not red' is true. in other words, a negation marks a false value, and the true value is the opposite meaning.
+ *
+ * here is how to construct a negation step by step:
+ *
+ * 1. take the opposite of a target word.
+ * 2. add a negation marker.
+ *    2a. add to the opposite word, i.e, negate the opposite word itself. (not recommended)
+ *    2b. add to a break syllable of the opposite word, i.e, negate the break syllable, not the opposite word itself. (recommended)
+ *
+ * for example:
+ *
+ * 1. 'understand' is the opposite of the target word 'misunderstand'.
+ * 2.
+ *    2a. adding a negation marker to the opposite word results in 'not understand'.
+ *    2b. adding a negation marker to a break syllable of the opposite word results in 'don't understand'.
+ *
+ * note: both 'do' and 'be' mean to merge.
+ * note: both the negations of 'do' and 'be' mean not to merge.
+ * note: in step 2a above, the negation is on 'understand', meaning to take the opposite of 'understand'.
+ * note: in step 2b above, the negation is on 'do', not on 'understand' itself, meaning to take the opposite of 'do', that is,
+ *       not to merge 'understand'.
  *
  * note: a predicate can express a complete meaning on its own without the help of other words.
  * note: in English, there are only two predicates, 'be' and 'do', which have already degenerated into break syllables, so we
@@ -110,7 +130,7 @@ int main ( int argc, char * argv [ ] )
     printf ( " C: a complement, which can be a verb, preposition, adjective, or noun, overlaid with break syllables, like 'do/don't'.\n" );
     printf ( " O: an object.\n" );
     printf ( "\n" );
-    printf ( "copyright (C) 2026.12.2 TOP WAYE topwaye@hotmail.com\n" );
+    printf ( "copyright (C) 2026.12.3 TOP WAYE topwaye@hotmail.com\n" );
     printf ( "***********************************************************************************************************************\n" );
 
     /* echo the results of the selected function group */
