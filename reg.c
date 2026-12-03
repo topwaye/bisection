@@ -42,7 +42,7 @@
  *
  * note: a predicate can express a complete meaning on its own without the help of other words.
  * note: in English, there are only two predicates, 'be' and 'do', which have already degenerated into break syllables, so we
- * no longer use the concept of predicates. instead, we use the concept of complements.
+ *       no longer use the concept of predicates. instead, we use the concept of complements.
  *
  * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing sentences, we need
  * to insert a subject into these complement-object phrases.
@@ -71,7 +71,7 @@
  *
  * note: whether a word is a subject, complement, or object is unconditionally determined by its position in the sentence formula.
  * note: the difference between a complement and an object is that a subject and a complement are in the same group, while an object
- * is in another group.
+ *       is in another group.
  *
  * here are example sentences applying the above formula:
  *
