@@ -18,30 +18,37 @@
  *
  * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negative form of 'do',
  * which means that 'do' is false, and the opposite meaning is true. for example, if 'red' is false, then the opposite meaning
- * 'not red' is true. in other words, a negation marks a false value, and the true value is the opposite meaning.
+ * 'not red' is true.
+ *
+ * in other words, a negation marks a false value, and the true value is the opposite meaning.
  *
  * here is how to construct a negation step by step:
  *
- * 1. take the opposite of a target word.
- * 2. add a negation marker.
- *    2a. add to the opposite word, i.e, negate the opposite word itself. (not recommended)
- *    2b. add to a break syllable of the opposite word, i.e, negate the break syllable, not the opposite word itself. (recommended)
+ * 1. take a false value from the opposite of a true value.
+ * 2. mark the false value.
+ *    2a. add a negation marker to the false value, i.e, negate the false value itself. ( not recommended )
+ *    2b. add a negation marker to a break syllable of the false value, i.e, negate the break syllable, not the false value itself.
+ *        ( recommended )
+ *
+ * here is how to parse a negation step by step:
+ *
+ * 1. get a false value from a negation marker.
+ * 2. get the true value from the opposite of the false value. ( optional )
  *
  * for example:
  *
- * 1. 'understand' is the opposite of the target word 'misunderstand'.
+ * 1. 'understand' is the false value for 'misunderstand'.
  * 2.
- *    2a. adding a negation marker to the opposite word results in 'not understand'.
- *    2b. adding a negation marker to a break syllable of the opposite word results in 'don't understand'.
+ *    2a. adding a negation marker to the false value results in 'not understand'.
+ *    2b. adding a negation marker to a break syllable of the false value results in 'don't understand'.
+ *
+ * for 2a, the negation is on 'understand', meaning to take the opposite of 'understand'.
+ * for 2b, the negation is on 'do', not on 'understand' itself, meaning to take the opposite of 'do', i.e, not to merge 'understand'.
  *
  * note: both 'do' and 'be' mean to merge.
  * note: both the negations of 'do' and 'be' mean not to merge.
- * note: in step 2a above, the negation is on 'understand', meaning to take the opposite of 'understand'.
- * note: in step 2b above, the negation is on 'do', not on 'understand' itself, meaning to take the opposite of 'do', that is,
- *       not to merge 'understand'.
- *
  * note: a predicate can express a complete meaning on its own without the help of other words.
- * note: in English, there are only two predicates, 'be' and 'do', which have already degenerated into break syllables, so we
+ * note: in English, there are only two predicates, 'do' and 'be', which have already degenerated into break syllables, so we
  *       no longer use the concept of predicates. instead, we use the concept of complements.
  *
  * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing sentences, we need
