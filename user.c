@@ -33,7 +33,9 @@
  * here is how to parse a negation step by step:
  *
  * 1. get a false value from a negation marker.
- * 2. get the true value from the opposite of the false value. ( optional )
+ *    1a. if the false value is not a break syllable, then the false value itself is the target false value.
+ *    1b. if the false value is a break syllable, then the value indicated by the break syllable is the target false value.
+ * 2. get the true value from the opposite of the target false value. ( optional )
  *
  * for example:
  *
@@ -43,10 +45,13 @@
  *    2b. adding a negation marker to a break syllable of the false value results in 'don't understand'.
  *
  * for 2a, the negation is on 'understand', meaning to take the opposite of 'understand'.
- * for 2b, the negation is on 'do', not on 'understand' itself, meaning to take the opposite of 'do', i.e, not to merge 'understand'.
+ * for 2b, the negation is on 'do', and 'do' is a break syllable indicating 'understand', so the negation applies to 'understand',
+ * meaning to take the opposite of 'understand'.
+ * for 2b, if a subject is inserted, for example, 'don't you understand', then the negation is on 'do', and 'do' is a break syllable
+ * indicating 'understand', so the negation applies to 'understand', meaning to take the opposite of 'understand'.
  *
- * note: both 'do' and 'be' mean to merge.
- * note: both the negations of 'do' and 'be' mean not to merge.
+ * note: if you put 'don't understand', 'don't you understand' and 'you don't understand' into the language formula for English below,
+ *       you will find that the structures of these three sentences are exactly the same!
  * note: a predicate can express a complete meaning on its own without the help of other words.
  * note: in English, there are only two predicates, 'do' and 'be', which have already degenerated into break syllables, so we
  *       no longer use the concept of predicates. instead, we use the concept of complements.
@@ -96,6 +101,9 @@
  *
  * 5. would you have been playing cards ?
  *    @@@playing | cards => @you @@playing | cards
+ *
+ * 6. don't be bad.
+ *    @@bad => @(you) @bad
  *
  * know that all the thinking in our brains is just mathematical permutations and combinations.
  *
@@ -404,6 +412,12 @@ void insert_8 ( void )
         new_word ( word_103 ),              /* break zone */
         new_word ( word_19 )                /* complement zone */
     );
+
+    /* inserting a subject */
+
+    struct en_word word_0 [ ] = { { "(you)" } };
+
+    link_words ( 2, segment_1, word_0 );
 
     /* forming a sentence */
 
@@ -1270,7 +1284,7 @@ void insert_31 ( void )
     );
 
     struct en_word word_0 [ ] = { { "(work)" }, { "(hard)" } };
-    struct en_word * segment_5 = new_word ( word_0 + 1 );
+    struct en_word * segment_5 = word_0 + 1;
 
     link_words
     (
