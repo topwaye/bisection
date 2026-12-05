@@ -16,42 +16,41 @@
  * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
  * he is negated. ( placed in a context of choice, it means a negative choice against him. )
  *
- * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negative form of 'do',
- * which means that 'do' is false, and the opposite meaning is true. for example, if 'red' is false, then the opposite meaning
- * 'not red' is true.
+ * 'do' is a predicate that has degenerated into a break syllable overlaid onto a subject. 'don't' is the negation of 'do',
+ * which means 'do' is false. ( which means the opposite of 'do' is true. for example, if 'red' is false, then the opposite,
+ * 'not red', is true. )
  *
- * in other words, a negation marks a false value, and the true value is the opposite meaning.
+ * in other words, a negation marks a false value. ( the truth value is the opposite of the false value. )
  *
- * here is how to construct a negation step by step:
+ * here is how to construct an unconditional negation step by step:
  *
- * 1. take a false value from the opposite of a true value.
- * 2. mark the false value.
- *    2a. add a negation marker to the false value, i.e, negate the false value itself. ( not recommended )
- *    2b. add a negation marker to a break syllable of the false value, i.e, negate the break syllable, not the false value itself.
- *        ( recommended )
+ * 1. take a false value ( from the opposite of a true value ).
+ * 2. mark a false value.
+ *    2a. add a negation marker to the false value.
  *
- * here is how to parse a negation step by step:
+ * here is how to construct a conditional negation step by step:
  *
- * 1. get a false value from a negation marker.
- *    1a. if the false value is not a break syllable, then the false value itself is the target false value.
- *    1b. if the false value is a break syllable, then the value indicated by the break syllable is the target false value.
- * 2. get the true value from the opposite of the target false value. ( optional )
+ * 1. take a true value.
+ * 2. mark a false value.
+ *    2a. add a negation marker to a break syllable of the true value to form a negative break syllable. this results in
+ *        the true value with the negative break syllable.
+ *    2b. insert a subject, then the subject with the negative break syllable is a false value compared to the true value.
  *
- * for example:
+ * an unconditional negation example:
  *
  * 1. 'understand' is the false value for 'misunderstand'.
- * 2.
- *    2a. adding a negation marker to the false value results in 'not understand'.
- *    2b. adding a negation marker to a break syllable of the false value results in 'don't understand'.
+ * 2. add a negation marker to the false value, resulting in 'not understand'.
+ * 3. 'understand' is indicated by the negation marker as a false value.
  *
- * for 2a, the negation is on 'understand', meaning to take the opposite of 'understand'.
- * for 2b, the negation is on 'do', and 'do' is a break syllable indicating 'understand', so the negation applies to 'understand',
- * meaning to take the opposite of 'understand'.
- * for 2b, if a subject is inserted, for example, 'don't you understand', then the negation is on 'do', and 'do' is a break syllable
- * indicating 'understand', so the negation applies to 'understand', meaning to take the opposite of 'understand'.
+ * a conditional negation example:
+ *
+ * 1. take 'understand' as a true value.
+ * 2. add a negation marker to a break syllable of 'understand', resulting in 'don't understand'.
+ * 3. insert a subject, resulting in 'don't you understand'.
+ * 4. 'you' is indicated by the negative break syllable 'don't' as a false value compared to 'understand'.
  *
  * note: if you put 'don't understand', 'don't you understand' and 'you don't understand' into the language formula for English below,
- *       you will find that the structures of these three sentences are exactly the same!
+ *       you will find that the structures of these three sentences are exactly the same.
  * note: a predicate can express a complete meaning on its own without the help of other words.
  * note: in English, there are only two predicates, 'do' and 'be', which have already degenerated into break syllables, so we
  *       no longer use the concept of predicates. instead, we use the concept of complements.
