@@ -6,12 +6,10 @@
  * basic human brain language logic shown by a recursive algorithm running on a basic CPU architecture.
  * give a few words to the algorithm, and it gives you an English sentence. this algorithm is called Bisection.
  *
- * being able to be clearly spoken and clearly heard was the top priority when English was invented in ancient times. that's
- * why it was necessary to change the pronunciation of certain words by adding break syllables. for example, 'play' is changed
- * to 'to play', and 'be' is changed to 'to be', that is, insert a break syllable as a breakpoint to make the target word sound
- * clearer in the middle of multiple words.
- *
- * another example: 'do' is overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
+ * for a language, being clearly spoken and clearly heard is the top priority. that is why it is necessary to change the pronunciation
+ * of certain words by adding break syllables. for example, 'play' is changed to 'to play', and 'be' is changed to 'to be', that is,
+ * add a break syllable as a breakpoint to make the target word sound clearer in the middle of multiple words. another example,
+ * 'do' is overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
  *
  * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
  * he is negated. ( placed in a context of choice, it means a negative choice against him. )
@@ -26,36 +24,45 @@
  *
  * 1. take a false value ( from the opposite of a true value ).
  * 2. mark a false value.
- *    2a. add a negation marker to the false value.
+ *    a. add a negation marker to a break syllable of the false value to form a negative break syllable, resulting in the false value
+ *       with the negative break syllable. ( recommended )
+ *    b. add a negation marker to the false value. ( not recommended )
  *
  * here is how to construct a conditional negation step by step:
  *
  * 1. take a true value.
  * 2. mark a false value.
- *    2a. add a negation marker to a break syllable of the true value to form a negative break syllable. this results in
- *        the true value with the negative break syllable.
- *    2b. insert a subject, then the subject with the negative break syllable is a false value compared to the true value.
+ *    1. add a negation marker to a break syllable of the true value to form a negative break syllable, resulting in the true value
+ *       with the negative break syllable.
+ *    2. insert a subject, then the subject with the negative break syllable is a false value compared to the true value.
  *
  * an unconditional negation example:
  *
  * 1. 'understand' is the false value for 'misunderstand'.
- * 2. add a negation marker to the false value, resulting in 'not understand'.
- * 3. 'understand' is indicated by the negation marker as a false value.
+ * 2.
+ *    a.
+ *       1. add a negation marker to a break syllable of 'understand', resulting in the prototype of 'don't understand'.
+ *       2. 'understand' is indicated as a false value by the negative break syllable 'don't'.
+ *    b.
+ *       1. add a negation marker to the false value, resulting in 'not understand'.
+ *       2. 'understand' is indicated by the negation marker as a false value.
  *
  * a conditional negation example:
  *
  * 1. take 'understand' as a true value.
- * 2. add a negation marker to a break syllable of 'understand', resulting in 'don't understand'.
+ * 2. add a negation marker to a break syllable of 'understand', resulting in the prototype of 'don't understand'.
  * 3. insert a subject, resulting in 'don't you understand'.
- * 4. 'you' is indicated by the negative break syllable 'don't' as a false value compared to 'understand'.
+ * 4. 'you' is indicated as a false value by the negative break syllable 'don't', compared to 'understand'.
  *
  * note: if you put 'don't understand', 'don't you understand' and 'you don't understand' into the language formula for English below,
  *       you will find that the structures of these three sentences are exactly the same.
- * note: a predicate can express a complete meaning on its own without the help of other words.
- * note: in English, there are only two predicates, 'do' and 'be', which have already degenerated into break syllables, so we
- *       no longer use the concept of predicates. instead, we use the concept of complements.
+ * note: a predicate can express a complete meaning on its own without the help of other words. in English, there are only
+ *       two predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer use the predicate concept.
+ *       instead, we use the complement concept.
+ * note: a break syllable can control whether a subject is a true or false value ( according to a given condition ), and whether
+ *       a complement is a true or false value.
  *
- * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing sentences, we need
+ * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing a sentence, we need
  * to insert a subject into these complement-object phrases.
  *
  * the language formula for English is as follows:
