@@ -25,7 +25,7 @@
  * 1. take a false value ( from the opposite of a true value ).
  * 2. mark a false value.
  *    a. add a negation marker to a break syllable of the false value to form a negative break syllable, resulting in the false value
- *       with the negative break syllable. ( recommended )
+ *       with a negative break syllable, in the form of a break syllable version of 'not' followed by the false value. ( recommended )
  *    b. add a negation marker to the false value. ( not recommended )
  *
  * here is how to construct a conditional negation step by step:
@@ -33,7 +33,7 @@
  * 1. take a true value.
  * 2. mark a false value.
  *    1. add a negation marker to a break syllable of the true value to form a negative break syllable, resulting in the true value
- *       with the negative break syllable.
+ *       with a negative break syllable, in the form of a break syllable version of 'not' followed by the true value.
  *    2. insert a subject, then the subject with the negative break syllable is a false value compared to the true value.
  *
  * an unconditional negation example:
@@ -59,8 +59,10 @@
  * note: a predicate can express a complete meaning on its own without the help of other words. in English, there are only
  *       two predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer use the predicate concept.
  *       instead, we use the complement concept.
- * note: a break syllable can control whether a subject is a true or false value ( according to a given condition ), and whether
- *       a complement is a true or false value.
+ * note: a negative break syllable can be combined with a subject to control whether a subject is a false value ( conditionally ),
+ *       or more commonly, combined with a complement to control whether a complement is a false value ( unconditionally ).
+ * note: the structure for a negative statement is 'subject + NOT + complement', where 'NOT' is a break syllable version of 'not',
+ *       that is, both 'don't' and 'aren't' are equivalent to 'NOT'!
  *
  * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing a sentence, we need
  * to insert a subject into these complement-object phrases.
