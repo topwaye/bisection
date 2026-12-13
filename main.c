@@ -9,7 +9,7 @@
  * for a language, being clearly spoken and clearly heard is the top priority. that is why it is necessary to change the pronunciation
  * of certain words by adding break syllables. for example, 'play' is changed to 'to play', and 'be' is changed to 'to be', that is,
  * add a break syllable as a breakpoint to make the target word sound clearer in the middle of multiple words. another example,
- * 'do' is SUPERFICIALLY overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
+ * 'do' is overlaid onto a subject to change pronunciation, helping to clearly locate the subject in a sentence.
  *
  * 'not' is a judgment concept in logic. it's a matter of 'true' or 'false'. for example, 'not him' means he is false, that is,
  * he is negated. ( placed in a context of choice, it means a negative choice against him. )
@@ -21,31 +21,33 @@
  *
  * note: in English, there are only 2 predicates, 'do' and 'be', which have already degenerated into break syllables, so we no longer
  *       use the predicate concept. instead, we use the complement concept.
- * note: the structure for a negative sentence is 'NOT ( subject * complement )', where 'NOT' is a break syllable version of 'not',
- *       that is, both 'don't' and 'aren't' are equivalent to 'NOT'!
+ * note: the structure for a negative sentence is 'subject NOT', where 'NOT' is a break syllable version of 'not', that is,
+ *       both 'don't' and 'aren't' are equivalent to 'NOT'!
  *
  * in ancient times, there were no subjects, only complement-object phrases. in modern times, when constructing a sentence, we need
- * to insert a subject into these complement-object phrases.
+ * to add a subject to these complement-object phrases.
  *
  * the language formula for English is as follows:
  *
- *              +
- *     +        S       +-------------------+
- *     C        C       |          O        |
- *    ---  =>  ---  =>  |      + -----      |
- *     O        O       |         S C       |
- *                      +-------------------+
+ *              S
+ *     +        +       +-------------+
+ *     C        C       |       O     |
+ *    ---  =>  ---  =>  |    S ---    |
+ *     O        O       |    +  C     |
+ *                      +-------------+
  *
  * the language formula extension for English is as follows:
  *
- *              +
- *     +        S
+ *              S
  *     +        +
- *     +        +       +-------------------+
- *     C        C       |          O        |
- *    ---  =>  ---  =>  |  + -------------  |
- *     O        O       |     S ( + + C )   |
- *                      +-------------------+
+ *     +        +
+ *     +        +       +-------------+
+ *     C        C       |       O     |
+ *    ---  =>  ---  =>  |    S ---    |
+ *     O        O       |    +  +     |
+ *                      |       +     |
+ *                      |       C     |
+ *                      +-------------+
  *
  *  +: a break syllable, like 'do' or 'be'.
  *  S: a subject.
@@ -56,46 +58,49 @@
  *
  * 1. who are you ?
  *
- *          #
- *    + ---------
- *      you * who
+ *         #
+ *    you ---
+ *     +  who
  *
  * 2. what do you think you play ?
- *                                        what
- *                                     ----------
- *          #            what          you * play
- *    + ----------- * ---------- => + ------------
- *      you * think   you * play       you * think
+ *                                    what
+ *                                you ----
+ *          #         what            play
+ *    you ----- * you ---- => you --------
+ *     +  think       play     +   think
  *
  * 3. don't you want me to play with him ?
- *                                                    him
- *                                                    ----
- *          me         #      him           me        with
- *    - ---------- * ------ * ---- => - ---------- * ------
- *      you * want   + play   with      you * want   + play
+ *                                         him
+ *                                         ----
+ *         me     #     him          me    with
+ *    you ---- * ---- * ---- => you ---- * ----
+ *     -  want    +     with     -  want    + 
+ *               play                      play
  *
  * 4. my love shall in my verse ever live young.
  *
- *                         young                                       young                my + verse
- *    + -------------------------------------------- => + ------------------------------- * ----------
- *                      my + verse                        ( my + love ) * ( ever + live )       in
- *      ( my + love ) * ---------- * ( ever + live )
- *                          in
+ *                             young                                 young      my + verse
+ *    ( my + love ) ---------------------------- => ( my + love ) ----------- * ----------
+ *          +       my + verse                            +       ever + live       in
+ *                  ---------- * ( ever + live )
+ *                      in
  *
  * 5. would you have been playing cards ?
  *
- *              cards
- *    + ---------------------
- *      you * ( + + playing )
+ *         cards
+ *    you -------
+ *     +     +
+ *           +
+ *        playing
  *
  * 6. don't be bad.
  *
- *              #
- *    - -------------------
- *      [ you ] * ( + bad )
+ *       #
+ *    - ---
+ *       +
+ *      bad
  *
- * note: English is multiplication and division. ( the positive and negative signs are transferable in multiplication, while division is
- *       viewed from a Y-axis perspective rather than an X-axis perspective! )
+ * note: English is division. ( which is viewed from a Y-axis perspective rather than an X-axis perspective! )
  * note: all the thinking in our brains is just mathematical permutations and combinations.
  *
  * https://github.com/topwaye/bisection
@@ -127,16 +132,16 @@ int main ( int argc, char * argv [ ] )
     printf ( "***********************************************************************************************************************\n" );
     printf ( "the English formula about how our brains construct sentences, called Bisection, is shown below:\n" );
     printf ( "\n" );
-    printf ( "      O\n" );
-    printf ( "  + -----\n" );
-    printf ( "     S C\n" );
+    printf ( "     O\n" );
+    printf ( "  S ---\n" );
+    printf ( "  +  C\n" );
     printf ( "\n" );
     printf ( " +: a break syllable, like 'do' or 'be'.\n" );
     printf ( " S: a subject.\n" );
     printf ( " C: a complement, which can be a verb, preposition, adjective, or noun, overlaid with break syllables.\n" );
     printf ( " O: an object.\n" );
     printf ( "\n" );
-    printf ( "copyright (C) 2026.12.9 TOP WAYE topwaye@hotmail.com\n" );
+    printf ( "copyright (C) 2026.12.13 TOP WAYE topwaye@hotmail.com\n" );
     printf ( "***********************************************************************************************************************\n" );
 
     /* echo the results of the selected function group */
